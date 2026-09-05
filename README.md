@@ -7,9 +7,9 @@
 | 05|How internet works|[How intwrnet works](https://github.com/latha-sree-b/kodnest_corejava/blob/main/05.Who%20internent%20works.md)|
 | 06|Types of Programming Languages|[Types of Programming Languages](https://github.com/latha-sree-b/kodnest_corejava/blob/main/06.Types%20of%20Programming%20Languages.md)|
 |07|Evolution of programming lanuages:c,c++,java,python|[Evolution of programming lanuages:c,c++,java,python](https://github.com/latha-sree-b/kodnest_corejava/blob/main/07.Evolution%20of%20Programming%20Languages%3A%20C%2C%20C%2B%2B%2C%20Java%20and%20Python.md)|
-|08|Evoluation of www |[Evoluation of www]()|
-|09|Programming vs praogramming Language|[Programming vs praogramming Language]()|
-|10|Features of Java|[Features of Java]()|
-|11|Scope of class and scope of main method|[Scope of class and scope of main method]()|
-|12|Monolithic and microservices|[Monolithic and microservices]()|
-|13|common java Applications|[common java Applications]()|
+|08|Evoluation of www |[Evoluation of www](https://github.com/latha-sree-b/kodnest_corejava/blob/main/08.evolution%20of%20www.md)|
+|09|Programming vs praogramming Language|[Programming vs praogramming Language](https://github.com/latha-sree-b/kodnest_corejava/blob/main/09.Programming%20vs%20Programming%20Lnaguage.md)|
+|10|Features of Java|[Features of Java](https://github.com/latha-sree-b/kodnest_corejava/blob/main/10.Features%20of%20java.md)|
+|11|Scope of class and scope of main method|[Scope of class and scope of main method](https://github.com/latha-sree-b/kodnest_corejava/blob/main/11.Scope%20of%20Class%20and%20scope%20of%20main().md)|
+|12|Monolithic and microservices|[Monolithic and microservices](https://github.com/latha-sree-b/kodnest_corejava/blob/main/12.Monolithic%20and%20micro%20serivece.md)|
+|13|common java Applications|[common java Applications](https://github.com/latha-sree-b/kodnest_corejava/blob/main/13.common%20java%20Applications.md)|
