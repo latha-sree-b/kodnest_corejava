@@ -13,7 +13,7 @@
 |11|Scope of class and scope of main method|[Scope of class and scope of main method](https://github.com/latha-sree-b/kodnest_corejava/blob/main/11.Scope%20of%20Class%20and%20scope%20of%20main().md)|
 |12|Monolithic and microservices|[Monolithic and microservices](https://github.com/latha-sree-b/kodnest_corejava/blob/main/12.Monolithic%20and%20micro%20serivece.md)|
 |13|common java Applications|[common java Applications](https://github.com/latha-sree-b/kodnest_corejava/blob/main/13.common%20java%20Applications.md)|
-|14|JDK,JRE,JVM|[JDK,JRE,JVM]()|
-|15|Java Interpreter vs JIT compiler|[Java Interpreter vs JIT compiler]()|
+|14|JDK,JRE,JVM|[JDK,JRE,JVM](https://github.com/latha-sree-b/kodnest_corejava/blob/main/14.JDK%2CJRE%2CJVM.md)|
+|15|Java Interpreter vs JIT compiler|[Java Interpreter vs JIT compiler](https://github.com/latha-sree-b/kodnest_corejava/blob/main/15.Java%20Interpreter%20vs%20JIT%20Compiler.md)|
 |16|Difference betweeen print() and println()|[Difference betweeen print() and println()](https://github.com/latha-sree-b/kodnest_corejava/blob/main/16.Difference%20between%20print()%20and%20println().md)|
 |17|Precedence Table|[Precendence Table](https://github.com/latha-sree-b/kodnest_corejava/blob/main/17.Precedence%20Table.md)|
