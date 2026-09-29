@@ -18,3 +18,4 @@
 |16|Difference betweeen print() and println()|[Difference betweeen print() and println()](https://github.com/latha-sree-b/kodnest_corejava/blob/main/16.Difference%20between%20print()%20and%20println().md)|
 |17|Precedence Table|[Precendence Table](https://github.com/latha-sree-b/kodnest_corejava/blob/main/17.Precedence%20Table.md)|
 |18|Statically Typed Programming Language|[Statically Typed Programming Language](https://github.com/latha-sree-b/kodnest_corejava/blob/main/18.Statically%20Typed.md)|
+|19|Comments in java|[comments in java](https://github.com/latha-sree-b/kodnest_corejava/blob/main/19.Comments%20in%20java.md)|
