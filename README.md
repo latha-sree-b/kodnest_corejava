@@ -15,5 +15,5 @@
 |13|common java Applications|[common java Applications](https://github.com/latha-sree-b/kodnest_corejava/blob/main/13.common%20java%20Applications.md)|
 |14|JDK,JRE,JVM|[JDK,JRE,JVM]()|
 |15|Java Interpreter vs JIT compiler|[Java Interpreter vs JIT compiler]()|
-|16|Difference betweeen print() and println()|[Difference betweeen print() and println()]()|
+|16|Difference betweeen print() and println()|[Difference betweeen print() and println()](https://github.com/latha-sree-b/kodnest_corejava/blob/main/16.Difference%20between%20print()%20and%20println().md)|
 |17|Precedence Table|[Precendence Table](https://github.com/latha-sree-b/kodnest_corejava/blob/main/17.Precedence%20Table.md)|
