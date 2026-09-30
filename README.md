@@ -19,3 +19,4 @@
 |17|Precedence Table|[Precendence Table](https://github.com/latha-sree-b/kodnest_corejava/blob/main/17.Precedence%20Table.md)|
 |18|Statically Typed Programming Language|[Statically Typed Programming Language](https://github.com/latha-sree-b/kodnest_corejava/blob/main/18.Statically%20Typed.md)|
 |19|Comments in java|[comments in java](https://github.com/latha-sree-b/kodnest_corejava/blob/main/19.Comments%20in%20java.md)|
+|20|Tokens in java|[Tokens in java](https://github.com/latha-sree-b/kodnest_corejava/blob/main/20.Tokens%20in%20java.md)|
