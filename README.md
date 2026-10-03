@@ -20,3 +20,6 @@
 |18|Statically Typed Programming Language|[Statically Typed Programming Language](https://github.com/latha-sree-b/kodnest_corejava/blob/main/18.Statically%20Typed.md)|
 |19|Comments in java|[comments in java](https://github.com/latha-sree-b/kodnest_corejava/blob/main/19.Comments%20in%20java.md)|
 |20|Tokens in java|[Tokens in java](https://github.com/latha-sree-b/kodnest_corejava/blob/main/20.Tokens%20in%20java.md)|
+|21|Java Methods,parameters,return Type|[Java Methods,parameters,return Type](https://github.com/latha-sree-b/kodnest_corejava/blob/main/21.Java%20Methods%2C%20Parameters%2C%20Return%20Type%20and%20Method%20Calling.md)|
+|22|Pass By value pass By Reference|[Pass by value,Pass by reference]()|
+|23|Operators|[Operators]()|
