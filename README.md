@@ -23,3 +23,7 @@
 |21|Java Methods,parameters,return Type|[Java Methods,parameters,return Type](https://github.com/latha-sree-b/kodnest_corejava/blob/main/21.Java%20Methods%2C%20Parameters%2C%20Return%20Type%20and%20Method%20Calling.md)|
 |22|Pass By value pass By Reference|[Pass by value,Pass by reference](https://github.com/latha-sree-b/kodnest_corejava/blob/main/22.Pass%20by%20value%20and%20pass%20by%20reference.md)|
 |23|Operators|[Operators](https://github.com/latha-sree-b/kodnest_corejava/blob/main/23.Operators.md)|
+|24|History of java|[History of Java](https://github.com/latha-sree-b/kodnest_corejava/blob/main/24.Historyof%20java.md)|
+|25|
+|26|
+|27|
