@@ -27,3 +27,4 @@
 |25|Java: Instance, Local and Parameter Variables, Scope and Shadowing|[Java: Instance, Local and Parameter Variables, Scope and Shadowing](https://github.com/latha-sree-b/kodnest_corejava/blob/main/25.Java%3A%20Instance%2C%20Local%20and%20Parameter%20Variables%2C%20Scope%20and%20Shadowing.md)
 |26|method overloading and method overriding|[method overloading and method overriding](https://github.com/latha-sree-b/kodnest_corejava/blob/main/26.method%20overloading%20and%20method%20overriding.md)|
 |27|constructor and setter Method|[constructor and setter method](https://github.com/latha-sree-b/kodnest_corejava/blob/main/27.constructor%20and%20setter%20method.md)|
+|28|constructor|[constructor](https://github.com/latha-sree-b/kodnest_corejava/blob/main/28.constructor.md)|
